@@ -39,8 +39,10 @@ If any Error, correct it in code and execute again
 
 Verify the generated waveform using Tabulation and Model Waveform
 
-PROGRAM:
+# OUTPUT:
 
-OUTPUT:
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/b728c678-7057-415b-8949-cb40ac51bf2e" />
 
-RESULT:
+
+# RESULT:
+<img width="1148" height="1422" alt="WhatsApp Image 2026-12-29 at 12 38 09 PM" src="https://github.com/user-attachments/assets/963232d1-d1f1-4c62-aabc-18520a7ad1af" />
